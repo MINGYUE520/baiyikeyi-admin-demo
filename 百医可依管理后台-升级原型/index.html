@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>百医可依管理后台</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/modules.css">
+</head>
+<body>
+  <div class="app-layout" id="appLayout">
+    <!-- 顶部通栏 -->
+    <header class="app-header">
+      <div class="header-left">
+        <div class="brand-box" id="brandBox" title="返回控制台">
+          <span class="brand-title">百医可依管理后台</span>
+        </div>
+        <button type="button" class="icon-btn sidebar-toggle" id="sidebarToggle" title="折叠或展开菜单" aria-label="折叠或展开菜单">
+          <span id="sidebarToggleIcon"></span>
+        </button>
+        <nav class="top-tabs-bar" id="topTabsBar" aria-label="已打开页面"></nav>
+      </div>
+      <div class="header-right">
+        <button type="button" class="header-bell-btn" id="topNotifyBtn" title="消息通知" aria-label="消息通知">
+          <span class="btn-svg" id="topBellIcon"></span>
+          <span class="bell-label">消息通知</span>
+          <span class="bell-badge" id="topBellBadge">0</span>
+        </button>
+        <div class="account-menu-wrap" id="accountMenuWrap">
+          <button type="button" class="user-profile-pill" id="userProfileBtn" aria-haspopup="menu" aria-expanded="false" title="切换登录账号与门店权限">
+            <span class="user-avatar-svg" id="userAvatarIcon"></span>
+            <span class="user-profile-name" id="headerAccountName">百医可依国医馆</span>
+          </button>
+          <div class="account-dropdown" id="accountDropdown" role="menu" hidden></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- 主体：左侧栏 + 右侧工作区 -->
+    <div class="app-body">
+      <aside class="app-sidebar" id="appSidebar">
+        <div class="sidebar-search-wrap">
+          <input type="text" class="sidebar-search-input" id="menuSearchInput" placeholder="搜索菜单" autocomplete="off" aria-label="搜索菜单">
+          <span class="sidebar-search-icon" id="menuSearchIcon"></span>
+        </div>
+        <nav class="sidebar-menu" id="sidebarMenu" aria-label="主导航"></nav>
+      </aside>
+
+      <main class="app-main" id="appMain">
+        <!-- 机构公告条 -->
+        <div class="broadcast-bar" id="broadcastBar">
+          <div class="broadcast-left">
+            <span class="broadcast-icon" id="broadcastIcon"></span>
+            <span class="broadcast-text" id="broadcastText"></span>
+          </div>
+          <div class="broadcast-actions">
+            <button type="button" class="broadcast-next-btn" id="broadcastNextBtn" title="查看下一条公告">下一条</button>
+          </div>
+        </div>
+
+        <!-- 页面动态视图容器 -->
+        <section class="page-viewport" id="pageViewport"></section>
+      </main>
+    </div>
+  </div>
+
+  <!-- 折叠侧边栏子菜单浮层 -->
+  <div class="sidebar-flyout" id="sidebarFlyout" hidden></div>
+  <!-- 通用弹窗容器 -->
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true"></div>
+  <!-- 图片预览容器 -->
+  <div class="lightbox-backdrop" id="lightboxBackdrop" aria-hidden="true"></div>
+  <!-- 轻提示容器 -->
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+
+  <!-- 顺序引入（离线 file:// 可直接运行） -->
+  <script src="js/clinic-rules.js"></script>
+  <script src="js/medical-icons.js"></script>
+  <script src="assets/banners/brand-herb.js"></script>
+  <script src="js/brand-studio.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/catalog-data.js"></script>
+  <script src="js/direction-engine.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/org-module.js"></script>
+  <script src="js/dept-module.js"></script>
+  <script src="js/doctor-module.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/project.js"></script>
+  <script src="js/review.js"></script>
+  <script src="js/notify.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
